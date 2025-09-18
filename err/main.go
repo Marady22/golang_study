@@ -1,0 +1,41 @@
+// package main
+
+// import (
+// 	"bufio"
+// 	"fmt"
+// 	"os"
+// )
+
+// func main() {
+// 	welcome := "Welcome to the playground!"
+// 	fmt.Println(welcome)
+
+// 	reader := bufio.NewReader(os.Stdin)
+// 	fmt.Println("Enter the rating for our pizza:")
+
+// 	input, _ := reader.ReadString('\n')
+// 	fmt.Println("Thanks for rating, ", input)
+// 	fmt.Printf("Type of this rating is %T", input)
+// }
+
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+)
+
+func main() {
+	// var welcome string = "hi everthing"
+	welcome := "Welcome to playground"
+	fmt.Println(welcome)
+
+	reader := bufio.NewReader(os.Stdin)
+	fmt.Println("Enter reating for our service: ")
+
+	_, err := reader.ReadString('\n')
+	fmt.Println("thank for rate", err)
+	fmt.Printf("Type of this rating is %T", err)
+
+}
